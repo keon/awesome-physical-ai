@@ -1151,6 +1151,7 @@ A curated list of academic papers and resources on **Physical AI** — focusing 
 | Intrinsic (Alphabet) | Industrial robotics software | Flowstate | [Web](https://intrinsic.ai/) · [Blog](https://intrinsic.ai/blog) |
 | Wayve | Embodied AI for driving | GAIA-1, LINGO | [Web](https://wayve.ai/) · [Blog](https://wayve.ai/thinking/) |
 | Cortex AI | Real-world data for embodied AI | Egocentric + robot datasets | [Web](https://cortexrobot.ai/) |
+| Humyn Labs | Egocentric data for robot learning | Egocentric sample datasets (stereo, depth, IMU, multi-view) | [Web](https://humynlabs.ai/) · [HF](https://huggingface.co/humyn-labs) |
 | Verne Robotics | Mobile manipulation | Nemo | [Web](https://www.vernerobotics.com/) |
 | Figure AI | Humanoid robots | Figure 01, Figure 02 | [Web](https://www.figure.ai/) |
 | 1X Technologies | Humanoid robots | NEO, EVE | [Web](https://www.1x.tech/) · [Blog](https://www.1x.tech/discover) |
