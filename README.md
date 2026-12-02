@@ -1196,6 +1196,7 @@ A curated list of academic papers and resources on **Physical AI** — focusing 
 
 > Other awesome lists and resources for robotics and embodied AI.
 
+- **Awesome Embodied AI**: [[GitHub](https://github.com/fendouai/awesome-embodied-ai)] - Bilingual reference guide to robotics hardware, software, models, datasets, and benchmarks.
 - **Awesome World Models**: [[GitHub](https://github.com/knightnemo/Awesome-World-Models)]
 - **Awesome-VLA-Robotics**: [[GitHub](https://github.com/Jiaaqiliu/Awesome-VLA-Robotics)]
 - **Awesome-VLA-RL**: [[GitHub](https://github.com/XiaoWei-i/Awesome-VLA-RL)]
