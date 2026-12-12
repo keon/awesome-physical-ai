@@ -1126,6 +1126,7 @@ A curated list of academic papers and resources on **Physical AI** — focusing 
 | MuBlE | Task planning benchmark | [Paper](https://arxiv.org/abs/2503.02834) · [Code](https://github.com/michaal94/MuBlE) |
 | LocoMuJoCo | Locomotion benchmark | [Docs](https://loco-mujoco.readthedocs.io/) · [Code](https://github.com/robfiras/loco-mujoco) |
 | BEHAVIOR Robot Suite | Whole-body manipulation | [Paper](https://arxiv.org/abs/2503.05652) · [Project](https://behavior-robot-suite.github.io/) |
+| Modo | MuJoCo Push-T/Push-L; checks if world models rank policies like physics | [Code](https://github.com/CLICKPCLICK/modo-sim) · [Demo](https://huggingface.co/spaces/clickpclick/modo-pusht-env) |
 
 ---
 
