@@ -447,6 +447,9 @@ A curated list of academic papers and resources on **Physical AI** — focusing 
 - **Cosmos-Predict2.5**: "World Simulation with Video Foundation Models for Physical AI", *NVIDIA, Oct 2025*. [[Paper](https://arxiv.org/abs/2511.00062)] [[Project](https://research.nvidia.com/labs/dir/cosmos-predict2.5/)] [[Code](https://github.com/nvidia-cosmos/cosmos-predict2.5)]
   - Open-source flow-based world foundation model unifying Text2World, Image2World, and Video2World; trained on 200M video clips at 2B/14B scales with RL post-training for Physical AI applications.
 
+- **Ψ-0.6**: "Ψ-0.6: Adaptive Streams of Thought in a Unified Vision-Language World Model", *arXiv, Oct 2026*. [[Paper](https://arxiv.org/abs/2610.32177)] [[Project](https://neuroailab.github.io/psi-website/blog/psi-0-6.html)] [[GitHub](https://github.com/neuroailab/psi-0.6)]
+  - A single model learns when to use words, depth, motion, camera pose or imagined views as intermediate steps in spatial reasoning.
+
 ### Embodied World Models
 
 > World models designed for robotic manipulation, navigation, and physical reasoning.
